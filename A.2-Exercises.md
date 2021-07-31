@@ -153,8 +153,9 @@ Test Data :
 color_list_1 = set(["White", "Black", "Red"])
 color_list_2 = set(["Red", "Green"])
 Expected Output :
+```python
 {'Black', 'White'}
-
+```
 
 30. Write a Python program that will accept the base and height of a triangle and compute the area. 
 
@@ -182,13 +183,17 @@ Expected Output :
 
 38. Write a Python program to solve (x + y) * (x + y). 
 Test Data : x = 4, y = 3
-Expected Output : (4 + 3) ^ 2) = 49
-
+Expected Output : 
+```python
+(4 + 3) ^ 2) = 49
+```
 
 39. Write a Python program to compute the future value of a specified principal amount, rate of interest, and a number of years. 
 Test Data : amt = 10000, int = 3.5, years = 7
-Expected Output : 12722.79
-
+Expected Output : 
+```python
+12722.79
+```
 
 40. Write a Python program to compute the distance between the points (x1, y1) and (x2, y2). 
 
@@ -445,9 +450,11 @@ Note: Availability: Unix.
 
 Sample data: n=20
 d = {"x":200}
-Expected Output : 0
+Expected Output : 
+```python
+0
 {}
-
+```
 
 
 123. Write a Python program to determine the largest and smallest integers, longs, floats. 
@@ -488,8 +495,10 @@ Expected Output : 0
 
 135. Write a Python program to print a variable without spaces between values. 
 Sample value : x =30
-Expected output : Value of x is "30"
-
+Expected output : 
+```python
+Value of x is "30"
+```
 
 136. Write a Python program to find files and skip directories of a given directory. 
 
@@ -505,16 +514,21 @@ Expected output : Value of x is "30"
 
 140. Write a Python program to convert an integer to binary keep leading zeros. 
 Sample data : x=12
-Expected output : 00001100
+Expected output : 
+```python
+00001100
 0000001100
-
+```
 
 141. Write a python program to convert decimal to hexadecimal. 
 Sample decimal number: 30, 4
-Expected output: 1e, 04
-
+Expected output: 
+```python
+1e, 04
+```
 
 142. Write a Python program to find the operating system name, platform and platform release date. 
+Sample Output:
 Operating system name:
 posix
 Platform name:
@@ -547,4 +561,3 @@ Note: Do not use built-in functions.
 
 150. Write a Python function to check whether a distinct pair of numbers whose product is odd present in a sequence of integer values. 
 
-```
