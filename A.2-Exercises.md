@@ -28,16 +28,13 @@ r = 1.1
 Area = 3.8013271108436504
 ```
 
-5. Write a Python program which accepts the user's first and last name and print them in reverse order with a space between them. 
+5a. Write a Python program to sum all the items in a list.
 
+5b. Write a Python program to multiply all the items in a list. 
 
-6. Write a Python program which accepts a sequence of comma-separated numbers from user and generate a list and a tuple with those numbers. 
-Sample data : 3, 5, 7, 23
-Output :
-```python
-List : ['3', ' 5', ' 7', ' 23']
-Tuple : ('3', ' 5', ' 7', ' 23')
-```python
+6a. Write a Python program to get the largest number from a list. 
+
+6b. Write a Python program to get the smallest number from a list. 
 
 7. Write a Python program to accept a filename from the user and print the extension of that. 
 Sample filename : abc.java
@@ -45,7 +42,6 @@ Output :
 ```python
 java
 ```
-
 
 8. Write a Python program to display the first and last colors from the following list. 
 ```python
