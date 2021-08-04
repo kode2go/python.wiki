@@ -1,10 +1,14 @@
-# Installing Python
+# 1. Installing Python
 
 Follow the instructions in the link below:
 
 https://realpython.com/installing-python/
 
-# Install Spyder
+# 2. Install Sublime Text
+
+https://www.sublimetext.com/
+
+# 3. Install Spyder
 
 Once you have installed Python on your computer you can then install Spyder by following the instructions in the link below:
 
