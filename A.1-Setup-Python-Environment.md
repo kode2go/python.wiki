@@ -8,6 +8,9 @@ https://realpython.com/installing-python/
 
 https://www.sublimetext.com/
 
+And install this package:
+https://github.com/wuub/SublimeREPL
+
 # 3. Install Spyder
 
 Once you have installed Python on your computer you can then install Spyder by following the instructions in the link below:
