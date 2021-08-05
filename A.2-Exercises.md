@@ -28,13 +28,15 @@ r = 1.1
 Area = 3.8013271108436504
 ```
 
-5a. Write a Python program to sum all the items in a list.
+5. Using `myList = [1981,2004,1999,2010,1989]`
 
-5b. Write a Python program to multiply all the items in a list. 
+5a. Write a Python program to sum all the items in `myList`.
 
-6a. Write a Python program to get the largest number from a list. 
+5b. Write a Python program to multiply all the items in `myList`. 
 
-6b. Write a Python program to get the smallest number from a list. 
+6a. Write a Python program to get the largest number from `myList`. 
+
+6b. Write a Python program to get the smallest number from a `myList`. 
 
 7. Write a Python program to accept a filename from the user and print the extension of that. 
 Sample filename : abc.java
