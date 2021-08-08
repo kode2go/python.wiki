@@ -23,6 +23,7 @@ https://medium.com/coderbyte/spyder-python-ide-for-absolute-beginners-89e4ea1832
 1. Can't see pandas in sublime although visible in command prompt
 - anaconda was installed first
 - python path for anaconda was not linked to sublime
+- go to the command prompt where it located and check it with:
 ```python
 import sys
 print(sys.executable)
