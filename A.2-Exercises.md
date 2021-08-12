@@ -2,7 +2,10 @@
 
 
 1. Write a Python program to print the following string in a specific format (see the output). 
-Sample String : "The programming language Python was conceived in the late 1980s, and its implementation was started in December 1989 by Guido van Rossum at CWI in the Netherlands, as a successor to ABC capable of exception handling and interfacing with the Amoeba operating system." Output :
+Sample String : "The programming language Python was conceived in the late 1980s, and its implementation was started in December 1989 by Guido van Rossum at CWI in the Netherlands, as a successor to ABC capable of exception handling and interfacing with the Amoeba operating system."
+* Note the spaces *
+
+Output :
 
 ```python
 The programming language Python was conceived in the late 1980s,
@@ -14,11 +17,12 @@ as a successor to ABC capable of exception handling and interfacing with the Amo
 2. Write a Python program to get the Python version you are using. 
 
 
-3. Write a Python program to display the current date and time.
+3. Write a Python program to display the current date and time using string slicing and the strftime function.
 Sample Output :
 ```python
 Current date and time :
 2014-07-05 14:34:14
+2014-07-05 14-34-14
 ```
 
 4. Write a Python program which accepts the radius of a circle from the user and compute the area. 
