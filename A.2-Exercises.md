@@ -209,11 +209,11 @@ b = 20
 mysum = a + b
 ```
 Explore the different ways to output variables with the `print` function that should output the following `sum of 10 and 20 is 30`, using 
-1. string concatenation
-2. convert variable into str
-3. using a tuple
-4. new style string formatting using .format
-5. using f-string formatting
+* string concatenation
+* convert variable into str
+* using a tuple
+* new style string formatting using .format
+* using f-string formatting
 
 42. Write a Python program to determine if a Python shell is executing in 32bit or 64bit mode on OS. 
 
