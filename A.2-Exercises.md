@@ -38,12 +38,14 @@ Area = 3.8013271108436504
 
 5b. Write a Python program to multiply all the items in `myList`. 
 
+6. Using `myList = [1981,2004,1999,2010,1989]`
+
 6a. Write a Python program to get the largest number from `myList`. 
 
 6b. Write a Python program to get the smallest number from a `myList`. 
 
 7. Write a Python program to accept a filename from the user and print the extension of that. 
-Sample filename : abc.java
+Sample `filename = abc.java456`
 Output :
 ```python
 java
@@ -200,8 +202,18 @@ Expected Output :
 40. Write a Python program to compute the distance between the points (x1, y1) and (x2, y2). 
 
 
-41. Write a Python program to check whether a file exists. 
-
+41. Given:
+```python
+a = 10
+b = 20
+mysum = a + b
+```
+Explore the different ways to output variables with the `print` function that should output the following `sum of 10 and 20 is 30`, using 
+1. string concatenation
+2. convert variable into str
+3. using a tuple
+4. new style string formatting using .format
+5. using f-string formatting
 
 42. Write a Python program to determine if a Python shell is executing in 32bit or 64bit mode on OS. 
 
