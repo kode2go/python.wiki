@@ -45,7 +45,7 @@ Area = 3.8013271108436504
 6b. Write a Python program to get the smallest number from a `myList`. 
 
 7. Write a Python program to accept a filename from the user and print the extension of that. 
-Sample `filename = abc.java456`
+Sample `filename = "abc.java456"`
 Output :
 ```python
 java
@@ -57,7 +57,7 @@ color_list = ["Red","Green","White" ,"Black"]
 ```
 
 9. Write a Python program to display the examination schedule. (extract the date from exam_st_date). 
-exam_st_date = (11, 12, 2014)
+`exam_st_date = "(11, 12, 2014)"`
 Sample Output : 
 ```python
 The examination will start from : 11 / 12 / 2014
