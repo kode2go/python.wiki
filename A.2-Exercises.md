@@ -70,7 +70,7 @@ Expected Result :
 615
 ```
 
-11. Write a Python program to print the documents (syntax, description etc.) of Python built-in function(s).
+11. Write a Python program of Python built-in function(s).
 Sample function : abs()
 Expected Result :
 ```python
@@ -82,13 +82,14 @@ Return the absolute value of the argument.
 Note : Use 'calendar' module.
 
 
-13. Write a Python program to print the following 'here document'. 
+13. Write a Python program to print the following: 
 Sample string :
+```
 a string that you "don't" have to escape
 This
 is a ....... multi-line
 heredoc string --------> example
-
+```
 
 14. Write a Python program to calculate number of days between two dates.
 Sample dates : (2014, 7, 2), (2014, 7, 11)
@@ -106,7 +107,8 @@ Expected output :
 17. Write a Python program to test whether a number is within 100 of 1000 or 2000. 
 
 
-18. Write a Python program to calculate the sum of three given numbers, if the values are equal then return three times of their sum. 
+18. Write a Python program to calculate the sum of three given numbers, if the values are equal then return three times of their sum.
+You must use a function to return the sum. 
 
 
 19. Write a Python program to get a new string from a given string where "Is" has been added to the front. If the given string already begins with "Is" then return the string unchanged. 
@@ -115,7 +117,7 @@ Expected output :
 20. Write a Python program to get a string which is n (non-negative integer) copies of a given string. 
 
 
-21. Write a Python program to find whether a given number (accept from the user) is even or odd, print out an appropriate message to the user. 
+21. Write a Python program to find whether a given number (accept from the user) is even or odd, print out an appropriate message to the user. You must write a function to check if the number is even and odd and return the result.
 
 
 22. Write a Python program to count the number 4 in a given list. 
