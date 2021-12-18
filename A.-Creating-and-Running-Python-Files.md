@@ -15,4 +15,4 @@ Then in your new Python file add and save the following:
 
 `print("Hello World")`
 
-![image](https://user-images.githubusercontent.com/29664888/146633659-6e0603ff-2200-456b-9d3b-f70641cc8d4f.png)
+![image](https://user-images.githubusercontent.com/29664888/146633843-75ce886d-2baf-4b20-bb67-748712cfce00.png)
