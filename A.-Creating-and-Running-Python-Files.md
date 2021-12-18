@@ -17,4 +17,9 @@ Then in your new Python file add and save the following:
 
 ![image](https://user-images.githubusercontent.com/29664888/146633856-b9889090-8a14-47ea-82bc-5ddffe2c31ac.png)
 
-
+To run it in your terminal do the following:
+```
+~$ python myfile.py
+Hello World
+~$
+```
