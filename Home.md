@@ -1,15 +1,18 @@
-# Python Lessons!
+# Python Developer
 
-Welcome! The first few pages is a tutorial on using python for the first time.
+Python is a diverse language and so there are different streams. The main ones are:
 
-Click on the page links on the right for the relevant lessons.
+1. Data Science Developer
+2. Software Developer
+3. Full Stack Web Developer
 
-Note this code was developed in the following environment:
-- OS: Windows 10, 
-- Python Version: 3.8.5
-- IDE: CoCalc & Sublime 3.2.2
+Lessons for each three are described below:
 
-# Data Science Stream
+To just get started not knowing where to begin do the Fundamental Introduction To Python:
+
+https://github.com/kode2go/python/wiki/1.-Introduction
+
+## Data Science Stream
 
 Fundamental Introduction To Python:
 
@@ -21,7 +24,7 @@ Python Lesson on Classes:
 
 https://github.com/kode2go/python-classes/wiki
 
-# Software Developer Stream
+## Software Developer Stream
 
 Fundamental Introduction To Python:
 
@@ -45,7 +48,7 @@ Fundamental Introduction To Solidity for Smart Contracts:
 
 https://github.com/kode2go/sol2go
 
-# Full Stack Web Developer Stream
+## Full Stack Web Developer Stream
 
 Fundamental Introduction To Python:
 
