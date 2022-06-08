@@ -17,7 +17,7 @@ as a successor to ABC capable of exception handling and interfacing with the Amo
 2. Write a Python program to get the Python version you are using. 
 
 
-3. Write a Python program to display the current date and time using string slicing and the strftime function.
+3. Write a Python program to display the current date and time.
 Sample Output :
 ```python
 Current date and time :
