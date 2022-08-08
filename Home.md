@@ -6,8 +6,6 @@ Python is a diverse language and so there are different streams. The main ones a
 2. Software Developer
 3. Full Stack Web Developer
 
-<iframe src="https://trinket.io/embed/python/a7d2903154" width="100%" height="356" frameborder="0" marginwidth="0" marginheight="0" allowfullscreen></iframe>
-
 Lessons for each three are described below:
 
 To just get started not knowing where to begin do the Fundamental Introduction To Python:
