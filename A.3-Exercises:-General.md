@@ -1,4 +1,4 @@
-**For the following exercises, complete on your computer with VS code:**
+**For the following exercises, complete on your computer with VS code or Spyder:**
 
 
 1. Write a Python program to print the following string in a specific format (see the output):
