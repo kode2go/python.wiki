@@ -1,9 +1,7 @@
-# General
+**For the following exercises, complete on your computer with VS code:**
 
 
-1. Write a Python program to print the following string in a specific format (see the output). 
-Sample String : "The programming language Python was conceived in the late 1980s, and its implementation was started in December 1989 by Guido van Rossum at CWI in the Netherlands, as a successor to ABC capable of exception handling and interfacing with the Amoeba operating system."
-* Note the spaces *
+1. Write a Python program to print the following string in a specific format (see the output):
 
 Output :
 
@@ -204,16 +202,4 @@ Expected Output :
 40. Write a Python program to compute the distance between the points (x1, y1) and (x2, y2). 
 
 
-41. Given:
-```python
-a = 10
-b = 20
-mysum = a + b
-```
-Explore the different ways to output variables with the `print` function that should output the following `sum of 10 and 20 is 30`, using 
-* string concatenation
-* convert variable into str
-* using a tuple
-* new style string formatting using .format
-* using f-string formatting
 
