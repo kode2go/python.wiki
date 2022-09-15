@@ -42,7 +42,7 @@ Area = 3.8013271108436504
 
 6b. Write a Python program to get the smallest number from a `myList`. 
 
-7. Write a Python program to accept a filename from the user and print the extension of that. 
+7. Write a Python program to extract `java` from a given string:
 Sample `filename = "abc.java456"`
 Output :
 ```python
