@@ -12,7 +12,7 @@ The programming language Python was conceived in the late 1980s,
 as a successor to ABC capable of exception handling and interfacing with the Amoeba operating system. 
 ```
 
-2. Write a Python program to get the Python version you are using. 
+2. Write a Python program to get the Python version you are using (google how to do it). 
 
 
 3. Write a Python program to display the current date and time.
@@ -77,7 +77,7 @@ Return the absolute value of the argument.
 ```
 
 12. Write a Python program to print the calendar of a given month and year.
-Note : Use 'calendar' module.
+Note : Use 'calendar' module. (google how to do it)
 
 
 13. Write a Python program to print the following: 
